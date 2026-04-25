@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happiest Birthday Princess 🎂👸🏻🧿💋✨
+ </title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    color: white;
+    text-align: center;
+}
+#intro {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  cursor: pointer;<style>
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    color: white;
+    text-align: center;
+
+}
+
+#main {
+  display: none;
+  padding-top: 100px;
+}
+
+h1 {
+  color: pink;
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="intro" onclick="start()">
+Tap to Open 💖
+</div>
+
+<div id="main">
+<h1>Happy Birthday Pranali ❤️</h1>
+<p id="text"></p>
+</div>
+
+<script>
+function start() {
+  document.getElementById("intro").style.display = "none";
+  document.getElementById("main").style.display = "block";
+  typeText();
+}
+
+let msg = "Panoo, there are 3 dates that are very important to me.
+The first is 18 February 2024 — the day we talked for the first time on chat.
+The second is 5 July 2025 — the day we came into a relationship.
+And the last, the most special one, is 7 May — my Bhaluuu’s birthday.
+Happy Birthday My Bhaluuu 🎂❤️💋
+I pray to God that all your dreams come true. Always keep smiling and always be mine 🙈
+May you get all the happiness in the world.
+Honestly, today I should have been with you celebrating your birthday. I really wanted to celebrate it with you, but because of my exams, it’s not possible right now 🥺
+I feel really bad about this…
+But it’s just this one birthday that I’m not able to celebrate with you. From now on, I’ll always be there with you, Panoo
+Happiest Birthday Wifeyyy 🎂👸🏻🧿💋✨
+
+                                               >*****************************<
+
+Tumse hi shuru, tumpe hi khatam meri har baat ho,
+Tum paas raho to har din khaas ho…
+Dil chahta hai bas itna,
+Har janam mein tum hi meri saath ho. ❤️
+
+
+";
+
+let i = 0;
+function typeText() {
+  if (i < msg.length) {
+    document.getElementById("text").innerHTML += msg.charAt(i);
+    i++;
+    setTimeout(typeText, 50);
+  }
+}
+</script>
+
+</body>
+</html>
